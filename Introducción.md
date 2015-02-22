@@ -1,4 +1,4 @@
-Bienvenidos a ESPORA Psicológica
+## Bienvenidos a ESPORA Psicológica
 
 La aplicación mejorará la forma en la que los datos son vaciados y optimizará los tiempos de análisis y cálculo estadístico de los mismos.
 
