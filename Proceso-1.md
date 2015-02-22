@@ -7,11 +7,6 @@ Ambientes
 Terapeutas
 --------------
 
-*This will be Italic*
+Cada terapeuta del sistema tendrá datos personales cómo: Nombre, Contactos, Rol, Grado, etc. De los cuales, los contactos deben ser visibles para el resto de sus compañeros en caso de tener que informarle cualquier cambio o aviso.
 
-**This will be Bold**
-
-- This will be a list item
-- This will be a list item
-
-    Add a indent and this will end up as code
+El rol describirá los privilegios de los que goza dentro de la aplicación.
