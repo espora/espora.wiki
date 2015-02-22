@@ -17,5 +17,5 @@ Las solicitudes pueden realizarse de dos maneras:
 
 Una vez que las solicitudes han sido registradas, es trabajo de los [Terapeutas](https://github.com/espora/espora/wiki/Proceso-2) contactar a los pacientes que, por una precedencia establecida, coincidan en sus horarios de atención.
 
-    *La precendencia busca seguir el órden siguiente:* **Estado Actual, Fecha de Solicitud, Marca de Reincidencia**.
+(*La precendencia busca seguir el órden siguiente:* **Estado Actual, Fecha de Solicitud, Marca de Reincidencia**).
 
