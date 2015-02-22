@@ -1,10 +1,7 @@
 
-	
-.md stands for markdown and is generated at the bottom of your github page as html.
 
-Typical syntax includes:
 
-Will become a heading
+Solicitudes
 ==============
 
 Will become a sub heading
