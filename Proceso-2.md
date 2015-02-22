@@ -1,0 +1,31 @@
+
+
+
+Usuarios
+==============
+
+Terapeutas
+--------------
+
+Cada terapeuta del sistema tendrá los siguientes datos personales: 
+**Nombre, Contactos (*Teléfono y Correo*), Rol, Grado  Escolar, Horarios, Fecha de Inicio, Sede**
+
+- *Los contactos deben ser visibles para el resto de los terapeutas en caso de tener que informarle cualquier cambio, aviso o cancelación de cita.*
+
+- *El rol describirá los privilegios y responsabilidades de los que goza el terapeuta dentro de la aplicación.*
+
+Todos los usuarios tienen asignados horarios y horas a cubrir por semana; dentro de estas deben agendar sus citas con los pacientes y conservar un registro de cada una por cada paciente.
+
+Para poder agentar las mismas, se debe trabajar sobre “LUE” (Lista Única de Espera) apartado de la aplicación que lleva el registro y orden de las solicitudes hechas por los pacientes para recibir atención psicológica.
+
+Los terapeutas podrán revisar LUE cada vez que quieran para ver el número de solicitantes y saber quiénes ya fueron contactados y quiénes no.
+
+El rango “Terapeuta” permite ingresar información de pacientes, así como poderlos contactar, ver sus datos personales, las citas del día y un registros detallados de los pacientes que ha tenido y la marca con la que cada uno salió después de su atención en el espacio. También poseerá la función de obtener estadísticas de sus datos por semestre y por año.
+
+Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre “FIE” (Formato de Ingreso y Egreso) el cual conservará los mismos campos que el formato base para su mejor manejo.
+
+Una vez que un paciente da por terminada su atención el terapeuta regresa a FIE para ingresar la información correspondiente al Egreso del paciente.
+
+El rango “Coordinador” podrá hacer todo lo que el “Terapeuta” puede hacer además de poder obtener estadísticas globales de la cede que administra, así como la información de todos los terapeutas a su cargo, y la posibilidad de dar de alta o baja a los mismos.
+
+Ambos roles poseen un nombre de usuario y una contraseña para ingresar al sistema el cual reconocerá el rol del usuario que ingresa y desplegará las funciones correspondientes al mismo.
