@@ -1,8 +1,7 @@
-Usuarios
-==============
+##Terapeutas
 
-Terapeutas
---------------
+Estructura
+-----------
 
 Cada terapeuta del sistema tendrá los siguientes datos personales: 
 - **Nombre** 
@@ -14,9 +13,9 @@ Cada terapeuta del sistema tendrá los siguientes datos personales:
 - **Fecha de Inicio**
 - **Sede**
 
-- *Los contactos deben ser visibles para el resto de los terapeutas en caso de tener que informarle cualquier cambio, aviso o cancelación de cita.*
+*Los contactos deben ser visibles para el resto de los terapeutas en caso de tener que informarle cualquier cambio, aviso o cancelación de cita.*
 
-- *El rol describirá los privilegios y responsabilidades de los que goza el terapeuta dentro de la aplicación.*
+*El rol describirá los privilegios y responsabilidades de los que goza el terapeuta dentro de la aplicación.*
 
 Todos los usuarios tienen asignados horarios y horas a cubrir por semana (dependiendo de la sede); dentro de estas deben agendar sus citas con los pacientes y conservar un registro de cada una por cada paciente.
 
