@@ -22,7 +22,7 @@ Los terapeutas podrán revisar LUE cada vez que quieran para ver el número de s
 
 El rango “Terapeuta” permite ingresar información de pacientes, así como poderlos contactar, ver sus datos personales, las citas del día y un registros detallados de los pacientes que ha tenido y la marca con la que cada uno salió después de su atención en el espacio. También poseerá la función de obtener estadísticas de sus datos por semestre y por año.
 
-Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre “FIE” (Formato de Ingreso y Egreso) el cual conservará los mismos campos que el formato base para su mejor manejo.
+Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre “[FIE](https://github.com/espora/espora/wiki/Proceso-4)” (Formato de Ingreso y Egreso) el cual conservará los mismos campos que el formato base para su mejor manejo.
 
 Una vez que un paciente da por terminada su atención el terapeuta regresa a FIE para ingresar la información correspondiente al Egreso del paciente.
 
