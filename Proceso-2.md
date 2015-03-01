@@ -16,7 +16,7 @@ Cada terapeuta del sistema tendrá los siguientes datos personales:
 
 Todos los usuarios tienen asignados horarios y horas a cubrir por semana; dentro de estas deben agendar sus citas con los pacientes y conservar un registro de cada una por cada paciente.
 
-Para poder agentar las mismas, se debe trabajar sobre “(*[LUE](https://github.com/espora/espora/wiki/Proceso-3)*)” (Lista Única de Espera) apartado de la aplicación que lleva el registro y orden de las solicitudes hechas por los pacientes para recibir atención psicológica.
+Para poder agentar las mismas, se debe trabajar sobre “*[LUE](https://github.com/espora/espora/wiki/Proceso-3)*” (Lista Única de Espera) apartado de la aplicación que lleva el registro y orden de las solicitudes hechas por los pacientes para recibir atención psicológica.
 
 Los terapeutas podrán revisar LUE cada vez que quieran para ver el número de solicitantes y saber quiénes ya fueron contactados y quiénes no.
 
