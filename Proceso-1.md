@@ -11,12 +11,10 @@ Las solicitudes pueden realizarse de dos maneras:
 
 - **Internet** (*Los aspirantes podrán llenar un formulario similar en el sitio web de ESPORA y está pasará a la lista de manera inmediata*).
 
-     *La aplicación busca identificar y eventualmente establecer una manera más eficiente de registrar y atender a la mayor cantidad de solicitantes.*
+     *La aplicación busca identificar y eventualmente establecer una manera más eficiente de registrar y atender a la mayor cantidad de solicitantes y reducir el número de los mismos que no logran ingresar al sistema y cuya información se pierde.*
 
      *Así como facilitar el guardado y mantener un registro factible del número de solicitudes por cada semestre y obtener información relevante del mismo proceso.*
 
 Una vez que las solicitudes han sido registradas, es trabajo de los [Terapeutas](https://github.com/espora/espora/wiki/Proceso-2) contactar a los pacientes que, por una precedencia establecida, coincidan en sus horarios de atención.
 
 (*La precendencia busca seguir el órden siguiente:* **Estado Actual, Fecha de Solicitud, Marca de Reincidencia**).
-
-Finalmente se desea optimizar este proceso para lograr atender a la mayoría de los solicitantes y reducir el número de los mismos que, por diversas razones, no logran ser atendidos y cuya información se pierde. 
