@@ -14,7 +14,7 @@ Cada terapeuta del sistema tendrá los siguientes datos personales:
 
 - *El rol describirá los privilegios y responsabilidades de los que goza el terapeuta dentro de la aplicación.*
 
-Todos los usuarios tienen asignados horarios y horas a cubrir por semana; dentro de estas deben agendar sus citas con los pacientes y conservar un registro de cada una por cada paciente.
+Todos los usuarios tienen asignados horarios y horas a cubrir por semana (dependiendo de la sede); dentro de estas deben agendar sus citas con los pacientes y conservar un registro de cada una por cada paciente.
 
 Para poder agentar las mismas, se debe trabajar sobre “*[LUE](https://github.com/espora/espora/wiki/Proceso-3)*” (Lista Única de Espera) apartado de la aplicación que lleva el registro y orden de las solicitudes hechas por los pacientes para recibir atención psicológica.
 
