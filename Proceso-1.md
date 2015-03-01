@@ -19,3 +19,4 @@ Una vez que las solicitudes han sido registradas, es trabajo de los [Terapeutas]
 
 (*La precendencia busca seguir el órden siguiente:* **Estado Actual, Fecha de Solicitud, Marca de Reincidencia**).
 
+Finalmente se desea optimizar este proceso para lograr atender a la mayoría de los solicitantes y reducir el número de los mismos que, por diversas razones, no logran ser atendidos y cuya información se pierde. 
