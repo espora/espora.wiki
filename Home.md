@@ -4,7 +4,7 @@
 Índice
 -----
 
-- Inicio
-- Terapeutas
-- LUE
-- FIE
+- [Inicio](https://github.com/espora/espora/wiki/Inicio)
+- [Terapeutas](https://github.com/espora/espora/wiki/Terapeutas)
+- [LUE](https://github.com/espora/espora/wiki/LUE)
+- [FIE](https://github.com/espora/espora/wiki/FIE)
