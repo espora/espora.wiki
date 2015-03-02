@@ -15,6 +15,6 @@ Las solicitudes pueden realizarse de dos maneras:
 
      *Así como facilitar el guardado y mantener un registro factible del número de solicitudes por cada semestre y obtener información relevante del mismo proceso.*
 
-Una vez que las solicitudes han sido registradas, es trabajo de los [Terapeutas](https://github.com/espora/espora/wiki/Proceso-2) contactar a los pacientes que, por una precedencia establecida, coincidan en sus horarios de atención.
+Una vez que las solicitudes han sido registradas, es trabajo de los [Terapeutas](https://github.com/espora/espora/wiki/Terapeutas) contactar a los pacientes que, por una precedencia establecida, coincidan en sus horarios de atención.
 
 (*La precendencia busca seguir el órden siguiente:* **Estado Actual, Fecha de Solicitud, Marca de Reincidencia**).
