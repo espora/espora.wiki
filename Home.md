@@ -1,4 +1,4 @@
-!Bienvenido a ESPORA Psicológica!
+¡Bienvenido a ESPORA Psicológica!
 =======
 
 Índice
