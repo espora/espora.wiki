@@ -1,7 +1,7 @@
 Solicitudes
 --------
 
-Los interesados en recibir los servivcios que ESPORA ofrece, deberán realizar una solicitud llenando un formato especial (*[FI](https://github.com/espora/espora/wiki/02-Formatos)*) para ser anexados a la lista de espera (*[LUE](https://github.com/espora/espora/wiki/05-LUE)*) y eventualmente atendidos.
+Los interesados en recibir los servivcios que ESPORA ofrece, deberán realizar una solicitud llenando un formato especial (*[FI](https://github.com/espora/espora/wiki/04-Formatos)*) para ser anexados a la lista de espera (*[LUE](https://github.com/espora/espora/wiki/05-LUE)*) y eventualmente atendidos.
 
 Las solicitudes pueden realizarse de dos maneras:
 - **Personal** (*Se llenará un formulario en el consultorio de la sede y después los terapeutas vaciarán la información del mismo a la aplicación*).
