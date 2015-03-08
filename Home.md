@@ -7,4 +7,4 @@
 - [Inicio](https://github.com/espora/espora/wiki/Inicio)
 - [Terapeutas](https://github.com/espora/espora/wiki/Terapeutas)
 - [LUE](https://github.com/espora/espora/wiki/LUE)
-- [FIE](https://github.com/espora/espora/wiki/FIE)
+- [Formatos](https://github.com/espora/espora/wiki/Formatos)
