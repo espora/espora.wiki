@@ -19,7 +19,7 @@ Cada terapeuta del sistema tendrá los siguientes datos personales:
 
 Todos los terapeutas tienen asignados horarios y horas a cubrir por semana (dependiendo de la sede); dentro de estas deben agendar sus citas con los pacientes y conservar un registro de cada una por cada paciente.
 
-Para poder agendar las mismas, se debe trabajar sobre “*[LUE](https://github.com/espora/espora/wiki/LUE)*” (Lista Única de Espera) apartado de la aplicación que lleva el registro y orden de las solicitudes hechas por los pacientes para recibir atención psicológica.
+Para poder agendar las mismas, se debe trabajar sobre “*[LUE](https://github.com/espora/espora/wiki/05-LUE)*” (Lista Única de Espera) apartado de la aplicación que lleva el registro y orden de las solicitudes hechas por los pacientes para recibir atención psicológica.
 
 Los terapeutas podrán revisar LUE cada vez que quieran para ver el número de solicitantes y saber quiénes ya fueron contactados y quiénes no.
 
@@ -39,6 +39,6 @@ Rangos
 
 *Ambos roles poseen un nombre de usuario y una contraseña para ingresar al sistema el cual reconocerá el rol del usuario que ingresa y desplegará las funciones correspondientes al mismo.*
 
-Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre los formatos “*[FI/FE](https://github.com/espora/espora/wiki/Formatos)*” (Formato de Ingreso y Formato de Egreso) el cual conservará los mismos campos que el formato base para su mejor manejo.
+Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre los formatos “*[FI/FE](https://github.com/espora/espora/wiki/04-Formatos)*” (Formato de Ingreso y Formato de Egreso) el cual conservará los mismos campos que el formato base para su mejor manejo.
 
 Una vez que un paciente da por terminada su atención el terapeuta regresa a los formatos para ingresar la información correspondiente al Egreso del paciente.
