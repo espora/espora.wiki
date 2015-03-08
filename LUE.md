@@ -1,2 +1,31 @@
 ## LUE (Lista Única de Espera)
 
+Estructura
+----------
+
+La información que LUE almacena se desplega ante los terapeutas en su pesaña específica; la lista muestra únicamennte información general de los solicitantes para identificarlos más eficientemente posible.
+
+Dicha información está compuesta por los siguientes rubros:
+- Número de Cuenta
+- Nombre completo
+- Fecha de Solicitud 
+- Condición
+- Status
+
+Acciones
+--------
+Todos los solicitantes serán desplegados para cada terapeuta que consulte LUE; pero para facilitar el proceso de emparejamiento Terapeuta-Solicitante, la lista cuenta con: **Buscador, Filtro** y **Ordenador**.
+
+- Buscador: El terapeuta podrá buscar en un campo de texto la característica deseada (bajo la información general) para realizar una búsqueda especifica sobre un grupo de solicitantes o sobre uno en particular.
+
+- Filtro: El usuario podrá además filtrar a los solicitantes de modo que sólo aparezcan en la lista aquellos que coincidan en sus horarios de atención y no tenga que buscarlos en la lista completa.
+
+- Ordenador: Esta acción permite ordenar la lista desplegada con base a cualquiera de los campos que esta contiene; ya sea en nombre alfabético por los nombres o incluso por antigüedad de solicitud y más importante aún, sobre la condición en la que se encuentren; ya que se desea atender lo antes posible a aquellos solicitantes que lleguen con una condición grave.
+
+*La combinación de estas tres acciones busca mejorar el control que un terapeuta tiene en la lista y hacer más eficiente el ingreso de los solicitantes al programa.* 
+
+Una vez que estás acciones se han aplicado a gusto del terapeuta, el mismo podrá desplegar el resto de la infromación relevante del solicitante, la cual concierne principalmente a los contactos del solicitante.
+
+Es tarea del usuario contactar al solicitante por la vía que mejor le parezca, ya sea por correo electrónico o por los teléfonos del mismo.
+
+Una vez que esta operación se haya realizado, el terapeuta podrá marcar con un botón que el solicitante fue contactado y así mismo esta etiqueta aparecerá en la lista para que ningún otro usuario trate de contactarlo nuevamente.
