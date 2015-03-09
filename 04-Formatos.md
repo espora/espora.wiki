@@ -19,6 +19,7 @@ La información recoletada es muy particular y específica, como ya se ha mencio
 
 *Además se guardará el nombre de los [Terapeutas](https://github.com/espora/espora/wiki/03-Terapeutas) que hayan contactado y/o atendido al paciente.*
 
+
 #Egreso
 
 Este formato asocia la información de ingreso de un paciente para detectar inmediatamente cualquier cambio después de que el mismo concluyó su atención ya sea bueno o incluso un resultado no deseado o poco satisfactorio.
