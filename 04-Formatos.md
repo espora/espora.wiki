@@ -31,15 +31,22 @@ Información de Egreso
 ---------
 
 Busca encontrar las relaciones antes explicadas y comprende:
-- **Cuánto cree que le ayudó el tratamiento** (Esto tiene 
 
-- **Áreas afectadas que detectaron mejorías**:
+- **Cuánto cree que le ayudó el tratamiento** (Posee cinco posibles valores desde "No ayudó nada" hasta "Ayudó Totalmente" y guarda relación con el siguiete rubro) 
 
-- **Estado Final**:
+- **Áreas afectadas que detectaron mejorías** (Busca identificar las diferencias con la información de Ingreso)
 
-- **Número de Sesiones**:
+- **Estado Final** (Busca identificar las diferencias con la información de Ingreso) 
 
-- **Fecha de finalización**:
+- **Fecha de finalización** (Busca identificar las diferencias con la información de Ingreso)
+
+- **Número de Sesiones** (Comprende casos especiales dependiendo del número de Sesiones)
 
 Evaluación del Tratamiento
 ---------
+
+- **Calificación Numérica**: Un valor del 1 al 10 para calificar la calidad de la ateción recibida.
+
+- **Recomendación del Servicio**: Posee cinco valores que estiman cúanto recomenarían los pacientes los servicios de ESPORA.
+
+- **Cualidades y Defectos**: Los pacientes podrán destacar las cosas que les agradaron de los servicios que recibieron así como las que les desagradaron con el objetivo de mantener y mejorar eventualmente.
