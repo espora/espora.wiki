@@ -26,8 +26,8 @@ Todos los solicitantes serán desplegados para cada terapeuta que consulte LUE; 
 
 Una vez que estás acciones se han aplicado a gusto del terapeuta, el mismo podrá desplegar el resto de la infromación relevante del solicitante, la cual concierne principalmente a los contactos del solicitante.
 
-*Es tarea del usuario contactar al solicitante por la vía que mejor le parezca, ya sea por correo electrónico o por los teléfonos del mismo.*
+*Es tarea del usuario contactar al solicitante por la vía que mejor le parezca, ya sea por correo electrónico o por los teléfonos del mismo. Hasta este momento todo solicitante tiene la marca de* **En Espera**.
 
-Una vez que esta operación se haya realizado, el terapeuta podrá marcar con un botón que el solicitante fue contactado y así mismo esta etiqueta aparecerá en la lista para que ningún otro usuario trate de contactarlo nuevamente.
+Una vez que esta operación se haya realizado, el terapeuta podrá marcar con un botón que el solicitante fue **Contactado** y así mismo esta etiqueta aparecerá en la lista para que ningún otro usuario trate de contactarlo nuevamente.
 
-Finalmente, una vez que el solicitante responde y se agenda la futura atención del mismo, pasará a ser un Paciente y saldrá de la lista de espera para ser agregado al FOSTI del terapeuta.
+Finalmente, una vez que el solicitante responde y se agenda la futura atención del mismo, pasará a ser un Paciente y permanece con la marca **En Tratamiento" y saldrá de la lista de espera para ser agregado al FOSTI del terapeuta.
