@@ -15,7 +15,7 @@ La información recoletada es muy particular y específica, como ya se ha mencio
 
 - *Datos de Ingreso*: Esta sección comprende la parte más relevante en cuanto al principio de la atención se refiere. Incluye: **Motivos de Consulta, Estado Actual*, Forma en la que se enteró de ESPORA, Dinero del que dispone, Atención previa, Áreas afectadas** y **Horarios**.
 
-*En particular, el dato de "Estado Actual" es relevante para LUE, ya que bajo este dato se puede atender antes o después a algunos solicitantes si su situación tiene prioridad.
+*En particular, el dato de "Estado Actual" es relevante para [LUE](https://github.com/espora/espora/wiki/05-LUE), ya que bajo este dato se puede atender antes o después a algunos solicitantes si su situación tiene prioridad.
 
 *Además se guardará el nombre de los terapeutas que hayan contactado o atendido al paciente.*
 
