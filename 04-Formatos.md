@@ -40,7 +40,10 @@ Busca encontrar las relaciones antes explicadas y comprende:
 
 - **Fecha de finalización** (Busca identificar las diferencias con la información de Ingreso)
 
-- **Número de Sesiones** (Comprende casos especiales dependiendo del número de Sesiones)
+- **Número de Sesiones** (Comprende casos especiales dependiendo del número de Sesiones como se explica acontinuación)
+
+- ** Status Final** (Se tienen tres posibles valores dependiendo de la forma en la que se desenvolvió el tratamiento y las condiciones que el paciente presentó para el mismo)
+
 
 Evaluación del Tratamiento
 ---------
@@ -50,3 +53,4 @@ Evaluación del Tratamiento
 - **Recomendación del Servicio**: Posee cinco valores que estiman cúanto recomenarían los pacientes los servicios de ESPORA.
 
 - **Cualidades y Defectos**: Los pacientes podrán destacar las cosas que les agradaron de los servicios que recibieron así como las que les desagradaron con el objetivo de mantener y mejorar eventualmente.
+
