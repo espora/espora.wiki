@@ -2,8 +2,7 @@
 
 La información recolectada en estos campos será la que en primera instancia identifique de manera única a cada solicitante y después haga una comparación relevante de los mismos una vez que terminan de una u otra forma su atención en el espacio.
 
-Ingreso
-------
+#Ingreso
 
 Este formato sirve para almacenar la información de los solicitantes antes de que se les de entrada al programa de atención y conocer un panorama general de las condiciones y estado actual de los estudiantes y poder así decidir la forma más prudente de atender su caso particular.
 
@@ -16,4 +15,31 @@ La información recoletada es muy particular y específica, como ya se ha mencio
 
 - *Datos de Ingreso*: Esta sección comprende la parte más relevante en cuanto al principio de la atención se refiere. Incluye: **Motivos de Consulta, Estado Actual*, Forma en la que se enteró de ESPORA, Dinero del que dispone, Atención previa, Áreas afectadas** y **Horarios**.
 
-*En particular, el dato de *Estado Actual* es relevante para LUE, ya que bajo este dato se puede atender antes o después a algunos solicitantes si su situación tiene prioridad.
+*En particular, el dato de "Estado Actual" es relevante para LUE, ya que bajo este dato se puede atender antes o después a algunos solicitantes si su situación tiene prioridad.
+
+*Además se guardará el nombre de los terapeutas que hayan contactado o atendido al paciente.*
+
+#Egreso
+
+Este formato asocia la información de ingreso de un paciente para detectar inmediatamente cualquier cambio después de que el mismo concluyó su atención ya sea bueno o incluso un resultado no deseado o poco satisfactorio.
+
+Ya que el formato guarda relación directa con la información de un paciente, se busca encontrar mejorías registrando nuevos datos sobre algunos puntos específicos y para analizar los posibles cambios.
+
+Para esto, las categorías son las siguientes: **Información de Egreso** y **Evaluación del Tratamiento**.
+
+Información de Egreso
+---------
+
+Busca encontrar las relaciones antes explicadas y comprende:
+- **Cuánto cree que le ayudó el tratamiento** (Esto tiene 
+
+- **Áreas afectadas que detectaron mejorías**:
+
+- **Estado Final**:
+
+- **Número de Sesiones**:
+
+- **Fecha de finalización**:
+
+Evaluación del Tratamiento
+---------
