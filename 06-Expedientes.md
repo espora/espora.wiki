@@ -8,3 +8,8 @@ Este será capaz de asociar la información de los formatos de ingreso y eventua
 
 Estructura 
 -------
+
+La información guardada en los expedientes de clasifica en dos categorías:
+
+ - General
+- Particular
