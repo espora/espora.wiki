@@ -11,5 +11,5 @@ Estructura
 
 La información guardada en los expedientes de clasifica en dos categorías:
 
- - General
+- General
 - Particular
