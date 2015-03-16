@@ -11,6 +11,6 @@ Estructura
 
 La información guardada en los expedientes de clasifica en dos categorías:
 
-- General: La cual es información que puede destacar a lo largo de las sesiones que tenga el paciente; ya sea que se presente desde la primera cita o hasta la última. El terapeuta podrá registrar estos parámetros cuando lo considere prudente.
+- **General:** La cual es información que puede destacar a lo largo de las sesiones que tenga el paciente; ya sea que se presente desde la primera cita o hasta la última. El terapeuta podrá registrar estos parámetros cuando lo considere prudente.
 
-- Particular: Esta información debe ser registrada por cada sesión para un mejor manejo y cálculo estadístico de las características y detalles relevantes que presente el paciente.
+- **Particular:** Esta información debe ser registrada por cada sesión para un mejor manejo y cálculo estadístico de las características y detalles relevantes que presente el paciente.
