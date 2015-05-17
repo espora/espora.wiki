@@ -23,3 +23,5 @@ La información guardada en los expedientes de clasifica en dos categorías:
 
  - **Particular:** Esta información debe ser registrada por cada sesión para un mejor manejo y cálculo estadístico de las características y detalles relevantes que presente el paciente.
 - Signos y Síntomas
+
+ - Además se tomarán hasta 5 valores por sesión con una etiqueta adicional que describirá la magnitud del signo/sintoma. Las cuales son: *Leve, Moderado* y *Severo*.
