@@ -11,7 +11,7 @@ La información recoletada es muy particular y específica, como ya se ha mencio
 
 - *Datos Escolares*: Sección que incluye **Número de Cuenta, Carrera, Año de Inicio, Semestre en Curso** y **Número de materias Reprobadas**.
 
-- *Contactos*: Básicamente consta de **Número Telefónico, Celular** y **Correo Electrónico**. 
+- *Contactos*: Básicamente consta de **Número Telefónico, Celular** y **Correo Electrónico** (De los cuales, se pedirá al menos como dato necesario un correo electrónico). 
 
 - *Datos de Ingreso*: Esta sección comprende la parte más relevante en cuanto al principio de la atención se refiere. Incluye: **Motivos de Consulta, Estado Actual*, Forma en la que se enteró de ESPORA, Dinero del que dispone, Atención previa, Áreas afectadas** y **Horarios**.
 
