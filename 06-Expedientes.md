@@ -11,11 +11,15 @@ Estructura
 
 La información guardada en los expedientes de clasifica en dos categorías:
 
- - **General:** La cual es información que puede destacar a lo largo de las sesiones que tenga el paciente; ya sea que se presente desde la primera cita o hasta la última. El terapeuta podrá registrar estos parámetros cuando lo considere prudente.Las categorías son las siguientes:
+ - **General:** La cual es información que puede destacar a lo largo de las sesiones que tenga el paciente; ya sea que se presente desde la primera cita o hasta la última. El terapeuta podrá registrar estos parámetros cuando lo considere prudente, pero sólo será uno por paciente para cada una de las siguientes categorías:
 - CIE10
 - Familiograma
 - Rasgos de los padres
+- Estructura Clínica
+
+ - Y para las siguientes categorías se podrán ingresar hasta 3 valores para cada una a lo largo de la psicoteraía:
+- Situaciones y Experiencias
+- Mecanismos de Defensa 
 
  - **Particular:** Esta información debe ser registrada por cada sesión para un mejor manejo y cálculo estadístico de las características y detalles relevantes que presente el paciente.
 - Signos y Síntomas
-- Situaciones y Experiencias
