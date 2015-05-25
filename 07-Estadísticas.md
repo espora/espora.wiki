@@ -2,6 +2,14 @@ Esta sección recompilará una serie de resultados representados en diferentes t
 
 Se tiene una precedencia establecida para estas gráficas. Ya se ha aislado y se desea recopilar resultados muy específicos.
 
+Toda la información se recompila en dos campos; uno **Particular** (Que desplegará los resultados por el semestre en curso) y otro **General** (Que mostrará los resultados por año).
+
+*Además se mantendrá un registro histórico de semestres y años pasados.*
+
+En adición el Administrador podrá obtener resultados por sede (bajo los parámetros anteriores).
+
+*Algunos resultados incluso compilarán y/o relacionarán información obtenida antes y después de una psicoterapia; como se verá acontinuación.*
+
 ## Resultados obtenidos con la solicitud
 
 **- Solicitudes**
