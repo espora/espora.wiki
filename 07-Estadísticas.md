@@ -8,6 +8,8 @@ Toda la información se recompila en dos campos; uno **Particular** (Que despleg
 
 En adición el Administrador podrá obtener resultados por sede (bajo los parámetros anteriores).
 
+El administrador podrá obtener los resultados que desee mediante una tabla completa de los resultados que le interesan; una vez que seleccione el tipo de información se desplegará a un lado la gráfica que representa esta información.
+
 *Algunos resultados incluso compilarán y/o relacionarán información obtenida antes y después de una psicoterapia; como se verá acontinuación.*
 
 ## Resultados obtenidos con la solicitud
