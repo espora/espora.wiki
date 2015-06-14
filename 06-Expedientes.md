@@ -9,6 +9,10 @@ Este será capaz de asociar la información de los formatos de ingreso y eventua
 Estructura 
 -------
 
+Los expedientes son abiertos como pestañas momentaneas para los terapeutas y estos podrás abrir más de uno a la vez. Estos a su vez podrán ser cerrados en cualquier momento.
+
+Para un mejor manejo de los registros en cada expediente se podrán además abrir la información de cada cita por paciente nuevamente como pestañas momentaneas dentro del expediente abierto.
+
 La información guardada en los expedientes de clasifica en dos categorías:
 
 La información **General** del expediente se mostrará al terapeuta como primera ventana y un cuadro de texto para observaciones sobre el paciente en general a lo largo de todas sus citas.
