@@ -6,7 +6,7 @@ El administrador a diferencia del resto de los terapeutas podrá ver en su pági
 
 Por cada semestre podrá desglosar esta información de manera particular y ver los resultados de los terapeutas que tiene a su cargo. 
 
-*Así sabrá cuantas solicitudes recibió cada uno y cuantos pacientes atendieron así como el estado final de cada uno.*
+*Así sabrá cuantas solicitudes recibió cada uno y cuantos pacientes atendieron así como el estado final de cada uno. Además de, evidentemente, su propio progreso.*
 
 El administrador será el encargado de obtener los reportes de las estádisticas de la información relevante tanto de los solicitantes como de los que fueron atendidos.
 
