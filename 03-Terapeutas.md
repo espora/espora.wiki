@@ -36,7 +36,7 @@ Rangos
 - Consultar la información de todos los terapeutas a su cargo. 
 - Poder dar de alta o baja a terapeutas.
 
-**[Don Coordinador](https://github.com/espora/espora/wiki/08-Don Coordinador):** Esta entidad será capaz de hacer lo que sus predecesores además de otras funciones que se explicarán con más detalle más adelante.
+**["Don Coordinador"](https://github.com/espora/espora/wiki/08-"Don Coordinador"):** Esta entidad será capaz de hacer lo que sus predecesores además de otras funciones que se explicarán con más detalle más adelante.
 
 *Todos los roles poseen un nombre de usuario y una contraseña para ingresar al sistema el cual reconocerá el rol del usuario que ingresa y desplegará las funciones correspondientes al mismo.*
 
