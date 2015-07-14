@@ -28,16 +28,17 @@ Rangos
 
 **Terapeuta:** Todo usuario con esta etiqueta tendrá permitido y como responsabilidad: 
 - Ingresar información de pacientes así como contactar a los mismos. 
-- Consultar: sus datos personales, las citas del día y un registros detallados de los pacientes que ha tenido así como la marca con la que cada uno salió después de su atención en el espacio. 
-- También poseerá la función de obtener estadísticas de sus datos por semestre y por año.
+- Consultar sus datos personales, las citas del día y un registros detallados de los pacientes que ha atendido así como la marca con la que cada uno salió después de su atención en el espacio.
 
 
 **Coordinador:** Todo usuario con esta etiqueta podrá hacer todo lo que el “Terapeuta” puede hacer; además de poder:
-- Obtener estadísticas globales de la sede que administra. 
+- Obtener estadísticas globales y particulares de la sede que administra.
 - Consultar la información de todos los terapeutas a su cargo. 
 - Poder dar de alta o baja a terapeutas.
 
-*Ambos roles poseen un nombre de usuario y una contraseña para ingresar al sistema el cual reconocerá el rol del usuario que ingresa y desplegará las funciones correspondientes al mismo.*
+**[Don Coordinador](https://github.com/espora/espora/wiki/08-Don Coordinador):** Esta entidad será capaz de hacer lo que sus predecesores además de otras funciones que se explicarán con más detalle más adelante.
+
+*Todos los roles poseen un nombre de usuario y una contraseña para ingresar al sistema el cual reconocerá el rol del usuario que ingresa y desplegará las funciones correspondientes al mismo.*
 
 Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre los formatos “*[FI/FE](https://github.com/espora/espora/wiki/04-Formatos)*” (Formato de Ingreso y Formato de Egreso) los cuales conservarán los mismos campos que los formatos base para su mejor manejo.
 
