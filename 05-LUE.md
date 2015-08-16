@@ -3,7 +3,7 @@
 Estructura
 ----------
 
-La información que LUE almacena, es obtenida de “*[FI/FE](https://github.com/espora/espora/wiki/04-Formatos)*” (Formato de Ingreso y Formato de Egreso) y se desplega ante los terapeutas en su pesaña específica; no obstante la lista muestra únicamennte información general de los solicitantes para identificarlos lo más eficientemente posible.
+La información que LUE almacena, es obtenida de “*[FI](https://github.com/espora/espora/wiki/04-Formatos)*” (Formato de Ingreso) y se desplega ante los terapeutas en su pesaña específica; no obstante la lista muestra únicamennte información general de los solicitantes para identificarlos lo más eficientemente posible.
 
 Dicha información está compuesta por los siguientes rubros:
 - Número de Cuenta
