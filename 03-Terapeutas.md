@@ -13,7 +13,7 @@ Cada terapeuta del sistema tendrá los siguientes datos personales:
 - **Fecha de Inicio**
 - **Sede**
 
-*Los contactos deben ser visibles para el resto de los terapeutas en caso de tener que informarle cualquier cambio, aviso o cancelación de cita.*
+*Los contactos deben ser visibles para el **Coordinador** en caso de tener que informarle cualquier cambio, aviso o cancelación de cita.*
 
 *El rol describirá los privilegios y responsabilidades de los que goza el terapeuta dentro de la aplicación.*
 
