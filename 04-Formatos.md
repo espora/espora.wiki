@@ -63,8 +63,10 @@ Es importante establecer las diferencias que hay entre estos estados.
 
 ESPORA posee un número estimado de Sesiones para dar por terminado el tratamiento (12 ó más en algunos casos).
 
-- Finalizado: Con este estado se marcan los pacientes que determinaron como terminado su tratamiento después de las aproximadamente 12 sesiones y actualizaron la información en su Formato de Egreso correspondiente.
+- Finalizado: Con este estado se marcan los pacientes que determinaron como terminado su tratamiento llenando su formato de Egreso después de las aproximadamente 12 sesiones.
 
-- Abandono: Este estado marca a aquellos pacientes que no terminaron su tratamiento por diversas causas; se llegó al máximo número de faltas, dejó de tener contacto con los terapeutas, pedió interés o incluso aquel que termina con todas sus sesiones pero tanto él, como los casos anteriores; el hecho de no llenar su formato de egreso lo marca dentro de este estado.
+- Interrumpido: Los pacientes que por distintas razones, desean continuar su tratamiento, pero se ven imposibilitados a hacerlo. Contactan a los terapeutas para confirmar que no podrá continuar con sus citas. Entonces se marca con esta etiqueta en tanto el interesado avise.
+
+- Abandono: Este estado marca a aquellos pacientes que no terminaron su tratamiento por diversas causas; se llegó al máximo número de faltas, dejó de tener contacto con los terapeutas, perdió interés o incluso aquel que termina con todas sus sesiones pero tanto él, como los casos anteriores; el hecho de no llenar su formato de egreso lo marca dentro de este estado.
 
 - Canalizado: Se tiene como marca, si a lo largo de las primeras sesiones (3 ó 4) se detecta un problema más complicado de lo que los terapeutas están capacitados a tratar. Se le envía a un lugar especializado y dentro del sistema se marca las características que presentó así como el lugar al que fue enviado.
