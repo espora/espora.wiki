@@ -2,9 +2,7 @@ Esta sección recompilará una serie de resultados representados en diferentes t
 
 Se tiene una precedencia establecida para estas gráficas. Ya se ha aislado y se desea recopilar resultados muy específicos.
 
-Toda la información se recompila en dos campos; uno **Particular** (Que desplegará los resultados por el semestre en curso) y otro **General** (Que mostrará los resultados por año).
-
-*Además se mantendrá un registro histórico de semestres y años pasados.*
+Toda la información se recompila en dos campos; uno **General** (Que desplegará los resultados por el semestre en curso) y otro **Comparativo** (Que mostrará la misma gráfica pero antes y después d ela atención dada).
 
 En adición el Administrador podrá obtener resultados por sede (bajo los parámetros anteriores).
 
@@ -14,14 +12,8 @@ El administrador podrá obtener los resultados que desee mediante una tabla comp
 
 ## Resultados obtenidos con la solicitud
 
-**- Solicitudes**
-
-![Solicitudes ](http://s13.postimg.org/twrhbgp2v/Solicitudes.png)
+**- Número de Solicitudes**
 
 **- Estado Actual**
 
-![Estado](http://s4.postimg.org/7c2cv6olp/Estado.png)
-
 **- Motivos de Consulta**
-
-![Motivos](http://s4.postimg.org/f3ehg03d9/Motivos.png)
