@@ -43,7 +43,7 @@ Busca encontrar las relaciones antes explicadas y comprende:
 
 - **Número de Sesiones** (Comprende casos especiales dependiendo del número de Sesiones como se explica acontinuación)
 
-- ** Status Final** (Se tienen tres posibles valores dependiendo de la forma en la que se desenvolvió el tratamiento y las condiciones que el paciente presentó para el mismo)
+- **Status Final** (Se tienen tres posibles valores dependiendo de la forma en la que se desenvolvió el tratamiento y las condiciones que el paciente presentó para el mismo)
 
 
 Evaluación del Tratamiento
