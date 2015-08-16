@@ -42,4 +42,4 @@ Rangos
 
 Para ingresar información de un nuevo solicitante los terapeutas deben trabajar sobre los formatos “*[FI/FE](https://github.com/espora/espora/wiki/04-Formatos)*” (Formato de Ingreso y Formato de Egreso) los cuales conservarán los mismos campos que los formatos base para su mejor manejo.
 
-Una vez que un paciente da por terminada su atención el terapeuta regresa a los formatos para ingresar la información correspondiente al Egreso del paciente.
+Una vez que un paciente da por terminada su atención el terapeuta irá al expediente del paciente en cuestión y llenará el formato de Egreso del paciente.
