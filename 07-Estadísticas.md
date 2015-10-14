@@ -38,6 +38,10 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total de la cantid
 
 Se mostrará una gráfica de barras que muestre el porcentaje total de los principales motivos de consulta señalados por cada alumno que realize una solicitud al espacio, a expensas de conservar un resultado histórico de consulta.
 
+**- Signos y Síntomas**
+
+Se mostrará una gráfica de barras que muestre el porcentaje total de los principales signos y síntomas señalados por cada alumno que alla comenzado su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
+
 
 ## Resultados después de la atención (finalizados)
 
@@ -53,7 +57,22 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total de la carrer
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total del semestre al que pertenece cada alumno que finalizó (llenó su formato de egreso) su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
 
-
 **- Adeudo de materias**
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de la cantidad de materias adeudadas por cada alumno que finalice (llene su formato de egreso) su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
+
+**- Nivel de ayuda**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total de la opinión, sobre la ayuda que la atención proporcionó, dada por los alumnos que finalizaron (llenaron su formato de egreso) su atención en el espacio dentro de las categorias dadas, a expensas de conservar un resultado histórico de consulta.
+
+**- Nivel de Recomendación**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total de la opinión, sobre qué tanto recomendarían los servicios del espacio a otras personas, dada por los alumnos que finalizaron (llenaron su formato de egreso) su atención en el espacio dentro de las categorias dadas, a expensas de conservar un resultado histórico de consulta.
+
+**- Nivel de Difusión**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total de la vía por la cual se enterarón sobre el servicio del espacio los alumnos que finalizaron (llenaron su formato de egreso) su atención en el espacio dentro de las categorias dadas, a expensas de conservar un resultado histórico de consulta.
+
+**- Calificación**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total de la calificación (numérica) con la que el espacio es evaluado de manera general por los alumnos que finalizaron (llenaron su formato de egreso) su atención en el espacio dentro de las categorias dadas, a expensas de conservar un resultado histórico de consulta.
