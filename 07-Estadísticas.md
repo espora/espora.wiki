@@ -34,6 +34,10 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total del semestre
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de la cantidad de materias adeudadas por cada alumno que realize una solicitud al espacio, a expensas de conservar un resultado histórico de consulta.
 
+**- Motivos de Consulta**
+
+Se mostrará una gráfica de barras que muestre el porcentaje total de los principales motivos de consulta señalados por cada alumno que realize una solicitud al espacio, a expensas de conservar un resultado histórico de consulta.
+
 
 ## Resultados después de la atención (finalizados)
 
