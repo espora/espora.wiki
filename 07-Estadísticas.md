@@ -12,26 +12,27 @@ El administrador podrá obtener los resultados que desee mediante una tabla comp
 
 ## Resultados comparativos (Solicitud vs Finalizados)
 
-**- Número de solicitudes y alumnos atendidos
+**- Número de solicitudes y alumnos atendidos**
+
 Para este resultado se mostrarán dos gráficas de puntos juntas, una para las solicitdes y otra para los finalizados, se mostrará la cantidad total de cada rubro en cada semestre. Se desea conocer el progreso de estas cada 4 semestres (esto es, el semestre en curso y 3 anteriores) a expensas de conservar un resultado histórico de consulta.
 
 ## Resultados de solicitudes
 
-**- Sexo de alumnos
+**- Sexo de alumnos**
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de hombres y mujeres que realizaron una solicitud al espacio en el semestre en curso, a expensas de conservar un resultado histórico de consulta.
 
-**- Carrera de procedencia
+**- Carrera de procedencia**
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de la carrera a la que pertenece cada alumno que realizó una solicitud al espacio en el semestre en curso correspondientes al plantel (facultad) en el que se realice el cálculo, a expensas de conservar un resultado histórico de consulta.
 
 ## Resultados después de la atención (finalizados)
 
-**- Sexo de alumnos
+**- Sexo de alumnos**
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de hombres y mujeres que finalizaron (llenaron su formato de egreso) su atención en el espacio en el semestre en curso, a expensas de conservar un resultado histórico de consulta.
 
-**- Carrera de procedencia
+**- Carrera de procedencia**
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de la carrera a la que pertenece cada alumno que finalizó (llenó su formato de egreso) su atención en el espacio en el semestre en curso correspondientes al plantel (facultad) en el que se realice el cálculo, a expensas de conservar un resultado histórico de consulta.
 
