@@ -34,9 +34,6 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total del semestre
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de la cantidad de materias adeudadas por cada alumno que realize una solicitud al espacio, a expensas de conservar un resultado histórico de consulta.
 
-**- Semestre de procedencia**
-
-Se mostrará una gráfica de pastel que muestre el porcentaje total del semestre al que pertenece cada alumno que realizó una solicitud al espacio, a expensas de conservar un resultado histórico de consulta.
 
 ## Resultados después de la atención (finalizados)
 
@@ -48,3 +45,11 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total de hombres y
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total de la carrera a la que pertenece cada alumno que finalizó (llenó su formato de egreso) su atención en el espacio correspondientes al plantel (facultad) en el que se realice el cálculo, a expensas de conservar un resultado histórico de consulta.
 
+**- Semestre de procedencia**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total del semestre al que pertenece cada alumno que finalizó (llenó su formato de egreso) su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
+
+
+**- Adeudo de materias**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total de la cantidad de materias adeudadas por cada alumno que finalice (llene su formato de egreso) su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
