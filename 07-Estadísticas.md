@@ -16,6 +16,14 @@ El administrador podrá obtener los resultados que desee mediante una tabla comp
 
 Para este resultado se mostrarán dos gráficas de puntos juntas, una para las solicitdes y otra para los finalizados, se mostrará la cantidad total de cada rubro en cada semestre. Se desea conocer el progreso de estas cada 4 semestres (esto es, el semestre en curso y 3 anteriores) a expensas de conservar un resultado histórico de consulta.
 
+**- Áreas afectadas y áreas mejoradas**
+
+Para este resultado se mostrarán dos gráficas de barras que reflejen el porcentaje de las principales áreas afectadas con relación a los motivos de consulta y se buscará comparar ambas barras (una al comienzo de la atención y otra al finalizar la misma) a expensas de conservar un resultado histórico de consulta.
+
+**- Estado emocional**
+
+Para este resultado se mostrarán dos gráficas de pastel que reflejen el porcentaje de los estados expresados por los alumnos y se buscará comparar ambas gráficas (una al comienzo de la atención y otra al finalizar la misma) a expensas de conservar un resultado histórico de consulta.
+
 ## Resultados de solicitudes
 
 **- Sexo de alumnos**
