@@ -83,4 +83,8 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total de la vía p
 
 **- Calificación**
 
-Se mostrará una gráfica de pastel que muestre el porcentaje total de la calificación (numérica) con la que el espacio es evaluado de manera general por los alumnos que finalizaron (llenaron su formato de egreso) su atención en el espacio dentro de las categorias dadas, a expensas de conservar un resultado histórico de consulta.
+Se mostrará una gráfica de pastel que muestre el porcentaje total de la calificación (numérica) con la que el espacio es evaluado de manera general por los alumnos que finalizaron (llenaron su formato de egreso) su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
+
+**- Bajas**
+
+Se mostrará una gráfica de pastel que muestre el porcentaje total del "status" con el que los alumnos hayan finalizado su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
