@@ -8,10 +8,12 @@ ESPORA es un espacio de atención psicológica que pretende:
 - Elaborar informes cualitativos y cuantitativos de las problemáticas detectadas a los directivos de la Facultad de Ciencias y que al mismo tiempo sirvan para generar investigación en el campo de la psicología clínica y social.
 - Finalmente, contar con un sistema de evaluación múltiple.
 
-Para asistir a estos procesos se realiza una aplicación web en un servidor seguro que garantiza el mejor desempeño de los puntos anteriores.
+Para asistir a estos procesos se realizó una aplicación web en un servidor seguro que garantiza el mejor desempeño de los puntos anteriores.
  
-La aplicación mejorará la forma en la que los datos son vaciados y optimizará los tiempos de análisis y cálculo estadístico de los mismos.
+La aplicación mejora la forma en la que los datos son vaciados y optimiza los tiempos de análisis y cálculo estadístico de los mismos.
 
 Se desea conservar un registro más seguro y leal de los datos de los pacientes y con los resultados obtenidos de los mismos encontrar una relación entre ellos que explique, pruebe o niegue la hipótesis de los terapeutas.
 
 El proyecto busca obtener todos los beneficios antes mencionados en todo espacio de atención psicológica en distintos planteles de educación y poder comparar los resultados considerando las características específicas del plantel en cuestion.
+
+*Hasta ahora se encuentran en funcionamiento dos planteles en la UNAM, la Facultad de Ciencias y la Facultad de Veterinaria.*
