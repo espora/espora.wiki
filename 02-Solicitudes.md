@@ -8,9 +8,9 @@ Las solicitudes pueden realizarse de dos maneras:
 
 - **Internet** (*Los aspirantes podrán llenar un formulario similar en el sitio web de ESPORA y está pasará a la lista de manera inmediata*).
 
-     *La aplicación busca identificar y eventualmente establecer una manera más eficiente de registrar y atender a la mayor cantidad de solicitantes y reducir el número de los mismos que no logran ingresar al sistema y cuya información se pierde.*
+     *La aplicación busca identificar y eventualmente establecer una manera más eficiente de atender a la mayor cantidad de solicitantes y reducir el número de los mismos que no logran ingresar al sistema y cuya información se pierde. Para esto se informará al Administrador de estos casos específicos.*
 
-     *Así como facilitar el guardado y mantener un registro factible del número de solicitudes por cada semestre y obtener información relevante del mismo proceso.*
+ Así se mantiene un registro factible del número de solicitudes por cada semestre y obtiene información relevante del mismo proceso.
 
 Una vez que las solicitudes han sido registradas, es trabajo de los [Terapeutas](https://github.com/espora/espora/wiki/03-Terapeutas) contactar a los pacientes que, por una precedencia establecida, coincidan en sus horarios de atención.
 
