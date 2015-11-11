@@ -1,6 +1,6 @@
 Esta entidad representa el grado más alto en los usuarios (Terapeutas). Exitirá uno solamente que se encargará de administrar cada Espora en alguna facultad, preparatoria o institución a la que este proyecto se extienda.
 
-Para esto; el administrador se encargará de controlar las estadísticas de todos los terapeutas  que laboren en la institución en la que tiene asignada.
+Para esto; el administrador se encargará de controlar las estadísticas de todos los terapeutas que laboren en la institución en la que estén asignados.
 
 A diferencia del resto de los terapeutas podrá ver en su página de inicio (perfil) una tabla detallada por semestre que incluirá el número de solicitudes recibidas, el número de atendidos y los Estados finales de cada paciente que entró al sistema.
 
