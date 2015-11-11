@@ -24,7 +24,7 @@ La información recoletada es muy particular y específica, como ya se ha mencio
 
 Este formato asocia la información de ingreso de un paciente para detectar inmediatamente cualquier cambio después de que el mismo concluyó su atención ya sea bueno o incluso un resultado no deseado o poco satisfactorio.
 
-Ya que el formato guarda relación directa con la información de un paciente, se busca encontrar mejorías registrando nuevos datos sobre algunos puntos específicos y para analizar los posibles cambios.
+Ya que el formato guarda relación directa con la información de un paciente, se busca encontrar mejoras registrando nuevos datos sobre algunos puntos específicos y para analizar los posibles cambios.
 
 Para esto, las categorías son las siguientes: **Información de Egreso** y **Evaluación del Tratamiento**.
 
