@@ -74,3 +74,5 @@ ESPORA posee un número estimado de Sesiones para dar por terminado el tratamien
 - **Canalizado**: Se tiene como marca, si a lo largo de las primeras sesiones (3 ó 4) se detecta un problema más complicado de lo que los terapeutas están capacitados a tratar. Se le envía a un lugar especializado y dentro del sistema se marca las características que presentó así como el lugar al que fue enviado.
 
 *Para este caso se implementará a futuro que de igual forma se llene un fomato de egreso hasta la sesión que se haya llegado para no perder información. Además del caso especial en el que el paciente siga en cita con los terapeutas de ESPORA además de su tratamiento específico. Según lo pautado por los terapeutas*
+
+*Ya que se maneja información "delicada" todo formato podrá imprimirse y ser firmado por los pacientes para asegurar su validez.*
