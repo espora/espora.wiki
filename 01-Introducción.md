@@ -2,10 +2,10 @@
 
 ESPORA es un espacio de atención psicológica que pretende: 
 
-- Brindar atención psicológica de calidad a los alumnos de la Facultad de Ciencias.
+- Brindar atención psicológica de calidad a los alumnos de la Facultad en la que se encuentre ESPORA.
 - Organizar, sistematizar y almacenar la información obtenida en la clínica.
 - Funcionar como una red que identifique problemáticas específicas en los alumnos, más allá del campo de la psicología, y ofrezca alternativas para su solución.
-- Elaborar informes cualitativos y cuantitativos de las problemáticas detectadas a los directivos de la Facultad de Ciencias y que al mismo tiempo sirvan para generar investigación en el campo de la psicología clínica y social.
+- Elaborar informes cualitativos y cuantitativos de las problemáticas detectadas a los directivos de la Facultad en la que se encuentre ESPORA y que al mismo tiempo sirvan para generar investigación en el campo de la psicología clínica y social.
 - Finalmente, contar con un sistema de evaluación múltiple.
 
 Para asistir a estos procesos se realizó una aplicación web en un servidor seguro que garantiza el mejor desempeño de los puntos anteriores.
