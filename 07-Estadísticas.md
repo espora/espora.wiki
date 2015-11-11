@@ -1,14 +1,14 @@
-Esta sección recompilará una serie de resultados representados en diferentes tipos de gráficas que describirán los porcentajes que le interesa tener a los terapeutas para mantener un control generalizado de sus psicoterapias a lo largo de cada paciente, semestre, año, etc.
+Esta sección recompila una serie de resultados representados en diferentes tipos de gráficas que describen los porcentajes que les interesa tener a los terapeutas para mantener un control generalizado de sus psicoterapias a lo largo de cada paciente, semestre, año, etc. Información que será de consulta exclusiva del Coordinador.
 
 Se tiene una precedencia establecida para estas gráficas. Ya se ha aislado y se desea recopilar resultados muy específicos.
 
-Toda la información se recompila en dos campos; uno **General** (Que desplegará los resultados por el semestre en curso) y otro **Comparativo** (Que mostrará la misma gráfica pero antes y después de la atención dada).
+Toda la información se clasifica en dos campos; uno **General** (Que desplegará los resultados por el semestre en curso) y otro **Comparativo** (Que mostrará la misma gráfica pero antes y después de la atención dada).
 
-En adición el Administrador podrá obtener resultados por sede (bajo los parámetros anteriores).
+*En adición el Administrador podrá obtener resultados por sede (bajo los parámetros anteriores).*
 
-El administrador podrá obtener los resultados que desee mediante una tabla completa de las categorías que le interesan(sede, periodo); el coordinador simplemente elijirá periodo sobre su sede; una vez que seleccione una de estas se desplegará el contenido de resultados correspondiente a estas categorías.
+El Administrador podrá obtener los resultados que desee mediante una tabla completa de las categorías que le interesan(sede, periodo); el coordinador simplemente elijirá periodo sobre su sede; una vez que seleccione una de estas se desplegará el contenido de resultados correspondiente a estas categorías.
 
-*Algunos resultados incluso compilarán y/o relacionarán información obtenida antes y después de una psicoterapia; como se verá acontinuación.*
+Algunos resultados incluso compilarán y/o relacionarán información obtenida antes y después de una psicoterapia; como se verá acontinuación.
 
 ## Resultados comparativos (Solicitud vs Finalizados)
 
@@ -88,3 +88,5 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total de la califi
 **- Bajas**
 
 Se mostrará una gráfica de pastel que muestre el porcentaje total del "status" con el que los alumnos hayan finalizado su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
+
+*Se desea implementar un cálculo de estas gráficas dadas dos marcas de periodos (del periodo inicio, al periodo final).*
