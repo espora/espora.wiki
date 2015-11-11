@@ -6,7 +6,7 @@ Toda la información se clasifica en dos campos; uno **General** (Que desplegar�
 
 *En adición el Administrador podrá obtener resultados por sede (bajo los parámetros anteriores).*
 
-El Administrador podrá obtener los resultados que desee mediante una tabla completa de las categorías que le interesan(sede, periodo); el coordinador simplemente elijirá periodo sobre su sede; una vez que seleccione una de estas se desplegará el contenido de resultados correspondiente a estas categorías.
+El Administrador podrá obtener los resultados que desee mediante una tabla completa de las categorías que le interesan (sede, periodo); el coordinador simplemente elijirá periodo sobre su sede; una vez que seleccione una de estas se desplegará el contenido de resultados correspondiente a estas categorías.
 
 Algunos resultados incluso compilarán y/o relacionarán información obtenida antes y después de una psicoterapia; como se verá acontinuación.
 
