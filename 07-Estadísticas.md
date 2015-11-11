@@ -90,3 +90,5 @@ Se mostrará una gráfica de pastel que muestre el porcentaje total de la califi
 Se mostrará una gráfica de pastel que muestre el porcentaje total del "status" con el que los alumnos hayan finalizado su atención en el espacio, a expensas de conservar un resultado histórico de consulta.
 
 *Se desea implementar un cálculo de estas gráficas dadas dos marcas de periodos (del periodo inicio, al periodo final).*
+
+*Además, para futuros reportes del progreso de ESPORA en general, se podrán imprimir estos resultados con notas que el terapeuta considere prudente.*
